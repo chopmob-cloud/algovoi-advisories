@@ -34,3 +34,10 @@ Each file states what was wrong, what the impact was, how it was found, the time
 ## Scope
 
 Advisories concern AlgoVoi operated services and first party software. Third party dependency advisories are referenced by link rather than republished.
+
+## Related
+
+<!-- related:begin -->
+- [`algovoi-secure-hub`](https://github.com/chopmob-cloud/algovoi-secure-hub): the self-hosted security and trust hub
+- [`algovoi-substrate`](https://github.com/chopmob-cloud/algovoi-substrate): the JCS (RFC 8785) canonicalisation substrate underneath
+<!-- related:end -->
