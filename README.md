@@ -9,6 +9,7 @@ We publish here rather than in the affected code repository for one reason: most
 | Date | Advisory | Severity | Status |
 |---|---|---|---|
 | 2026-11-25 | [Unscreened sanctions verdict and signed compliance receipt](2026-11-25-unscreened-sanctions.md) | High | Fixed, deployed |
+| 2026-12-16 | [Period cap bucket taken from the caller supplied intent timestamp](2026-12-16-period-cap-caller-timestamp.md) | High | Fixed, no package release yet |
 
 ## Reporting a vulnerability
 
