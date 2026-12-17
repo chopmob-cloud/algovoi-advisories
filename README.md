@@ -9,7 +9,7 @@ We publish here rather than in the affected code repository for one reason: most
 | Date | Advisory | Severity | Status |
 |---|---|---|---|
 | 2026-11-25 | [Unscreened sanctions verdict and signed compliance receipt](2026-11-25-unscreened-sanctions.md) | High | Fixed, deployed |
-| 2026-12-16 | [Period cap bucket taken from the caller supplied intent timestamp](2026-12-16-period-cap-caller-timestamp.md) | High | Fixed, PyPI 0.1.1 published; npm 0.1.2 pending |
+| 2026-12-16 | [Period cap bucket taken from the caller supplied intent timestamp](2026-12-16-period-cap-caller-timestamp.md) | High | Fixed, PyPI 0.1.1 and npm 0.1.2 published |
 
 ## Reporting a vulnerability
 

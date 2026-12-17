@@ -1,6 +1,6 @@
 # 2026-12-16: period cap bucket taken from the caller supplied intent timestamp
 
-Status: fixed on the default branches of both repositories; PyPI 0.1.1 published; npm 0.1.2 not yet published.
+Status: fixed on the default branches of both repositories; PyPI 0.1.1 and npm 0.1.2 published.
 Affected: algovoi-agent-guard 0.1.0 on PyPI; algovoi-agent-guard 0.1.0 and 0.1.1 on npm.
 Found by: alice, https://github.com/seois011011-hue
 Reported: 2026-12-16, 15:17 UTC
@@ -47,7 +47,7 @@ Periods outside daily, weekly, monthly and yearly (`once` and unknown values) us
 3. Regression tests cover the shifted timestamp and the ledger bucket: two in `test/guard.test.mjs` and two in `tests/test_guard.py`.
 4. Mutation checks: reverting the bucket derivation to the intent timestamp fails 2 TypeScript and 2 Python tests; reverting the ledger timestamp fails 1 TypeScript and 1 Python test.
 5. The library READMEs now state that the budget period bucket comes from the guard's decision clock, and record 41 TypeScript tests and 262 Python tests.
-6. PyPI 0.1.1 was published on 2026-12-17 with the fix. npm 0.1.2 is tagged but not yet published; npm 0.1.0 and 0.1.1 and PyPI 0.1.0 remain affected until it is published.
+6. PyPI 0.1.1 and npm 0.1.2 were published on 2026-12-17 with the fix; PyPI 0.1.0 and npm 0.1.0 and 0.1.1 remain affected.
 7. Not changed in this fix: the approval text format. The countersign already binds the full intent including `at` through `intent_ref`; displaying the timestamp in the approval text is noted for a separate change.
 
 ## Timeline (UTC)
@@ -60,6 +60,7 @@ Periods outside daily, weekly, monthly and yearly (`once` and unknown values) us
 | 2026-12-16 15:56 | Fix committed to the TypeScript default branch (`ebe9186d`) |
 | 2026-12-16 15:56 | Fix committed to the Python default branch (`c4ccb353`) |
 | 2026-12-17 10:20 | PyPI 0.1.1 published with the fix |
+| 2026-12-17 10:43 | npm 0.1.2 published with the fix |
 
 ## Verification
 
