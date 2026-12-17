@@ -10,6 +10,7 @@ We publish here rather than in the affected code repository for one reason: most
 |---|---|---|---|
 | 2026-11-25 | [Unscreened sanctions verdict and signed compliance receipt](2026-11-25-unscreened-sanctions.md) | High | Fixed, deployed |
 | 2026-12-16 | [Period cap bucket taken from the caller supplied intent timestamp](2026-12-16-period-cap-caller-timestamp.md) | High | Fixed, PyPI 0.1.1 and npm 0.1.2 published |
+| 2026-12-17 | [Approval text shows integer minor units without the asset scale](2026-12-17-minor-unit-approval-text.md) | Low | Fixed, PyPI 0.1.2 and npm 0.1.3 published |
 
 ## Reporting a vulnerability
 
